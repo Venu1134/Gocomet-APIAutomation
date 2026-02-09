@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [Gocomet API Automation suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="2" parallel="tests" name="Gocoment API tests(failed)">
+    <classes>
+      <class name="tests.BookingTests">
+        <methods>
+          <include name="getBookingTest"/>
+          <include name="createBookingTest"/>
+        </methods>
+      </class> <!-- tests.BookingTests -->
+      <class name="tests.CreateTokenTests">
+        <methods>
+          <include name="createTokenTest"/>
+        </methods>
+      </class> <!-- tests.CreateTokenTests -->
+    </classes>
+  </test> <!-- Gocoment API tests(failed) -->
+</suite> <!-- Failed suite [Gocomet API Automation suite] -->

@@ -5,7 +5,6 @@
     <classes>
       <class name="tests.BookingTests">
         <methods>
-          <include name="getBookingTest"/>
           <include name="createBookingTest"/>
         </methods>
       </class> <!-- tests.BookingTests -->

@@ -28,9 +28,9 @@ public class BookingTests {
 	public void getBookingTest() {
 		BookingService bookingService = new BookingService();
 		
-		Response response = bookingService.getBookingById(1);
+		Response response = bookingService.getBookingById(2);
 		Assert.assertEquals(response.getStatusCode(), 200);
 		int bookingId = response.jsonPath().getInt("bookingid");
-		Assert.assertTrue(bookingId == 1);
+		Assert.assertTrue(bookingId == 2);
 	}
 }
